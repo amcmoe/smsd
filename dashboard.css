@@ -1766,7 +1766,7 @@ body[data-theme="light"] .switch-page h1{
 }
 
 .switch-page-wide .switch-columns .column{
-  width:clamp(300px,18vw,390px);
+  width:clamp(320px,19vw,420px);
 }
 
 .switch-page-wide .switch-heading{
@@ -1783,7 +1783,7 @@ body[data-theme="light"] .switch-page h1{
 }
 
 .switch-page-wide .switch-name{
-  font-size:clamp(14px,.9vw,17px);
+  font-size:clamp(12px,.8vw,14px);
   line-height:1.2;
 }
 
@@ -1794,7 +1794,7 @@ body[data-theme="light"] .switch-page h1{
 
 /* IFES has 7 columns + long headings; keep it tighter than generic wide pages */
 .switch-page-ifes .switch-columns .column{
-  width:clamp(240px,14vw,300px);
+  width:clamp(260px,15vw,330px);
 }
 
 .switch-page-ifes .switch-heading{
@@ -1804,7 +1804,7 @@ body[data-theme="light"] .switch-page h1{
 }
 
 .switch-page-ifes .switch-name{
-  font-size:clamp(14px,.9vw,17px);
+  font-size:clamp(11px,.75vw,13px);
   line-height:1.2;
 }
 
@@ -2305,10 +2305,22 @@ body[data-theme="dark"] .switch-ip{
     padding:8px 10px;
     column-gap:8px;
   }
-  .switch-page-bshs .switch-name,
-  .switch-page-wide .switch-name,
-  .switch-page-ifes .switch-name{
+  .switch-page-bshs .switch-name{
     font-size:14px;
+    line-height:1.2;
+    font-weight:500;
+    letter-spacing:.06px;
+    white-space:nowrap;
+  }
+  .switch-page-wide .switch-name{
+    font-size:12px;
+    line-height:1.2;
+    font-weight:500;
+    letter-spacing:.06px;
+    white-space:nowrap;
+  }
+  .switch-page-ifes .switch-name{
+    font-size:11px;
     line-height:1.2;
     font-weight:500;
     letter-spacing:.06px;
